@@ -123,6 +123,9 @@ ab.chatgpt.com
 oaiusercontent.com
 ws.chatgpt.com
 
+# Claude Code sessions keep the proxy address they started with, so their requests fail once Zen stops or restarts.
+api.anthropic.com
+
 # Issues
 # https://github.com/ZenPrivacy/zen-desktop/pull/223
 account.booking.com
